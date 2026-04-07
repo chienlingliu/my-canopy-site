@@ -1,10 +1,18 @@
-title: Site title
+title: Maps and the History of Medicine
 collection:
-  - https:tripleyefish.com/mixtape/222/manifest
+  - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
+  - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
+  - https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00013378/manifest
+  - https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~338039~90106023/manifest
+  - https://www.loc.gov/item/76697117/manifest.json
 manifest:
-  - https://tripleyefish.com/mixtape/222/manifest
+  - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
+  - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
+  - https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00013378/manifest
+  - https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~338039~90106023/manifest
+  - https://www.loc.gov/item/76697117/manifest.json
 metadata:
-  - Subject: Maps and Medicine
+  - Subject: Maps and the History of Medicine
   - Date: Spring 2026
   - Language
   - Genre: Materials for UCLA HIST 191I (Zeleny)
