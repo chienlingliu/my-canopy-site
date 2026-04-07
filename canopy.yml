@@ -1,23 +1,20 @@
 title: Site title
 collection:
-  - https://api.dc.library.northwestern.edu/api/v2/collections/7ac5769f-a1d9-4227-a350-bf8bd8b1cddc?as=iiif
-  - https://api.dc.library.northwestern.edu/api/v2/collections/94536627-cfdf-413c-852b-0cb16d986da3?as=iiif
+  - https:tripleyefish.com/mixtape/222/manifest
 manifest:
-  - https://iiif.vam.ac.uk/collections/O1267239/manifest.json
-  - https://iiif.vam.ac.uk/collections/O755793/manifest.json
-  - https://iiif.vam.ac.uk/collections/O136839/manifest.json
-  - https://iiif.vam.ac.uk/collections/O74660/manifest.json
+  - https://tripleyefish.com/mixtape/222/manifest
 metadata:
-  - Subject
-  - Date
+  - Subject: Maps and Medicine
+  - Date: Spring 2026
   - Language
-  - Genre
+  - Genre: Materials for UCLA HIST 191I (Zeleny)
+  - Note: This Mixtape collection was curated by Dr. Chien-Ling Liu Zeleny for use in her course HIST 191I: "Plotting Death: Maps, Medicine & Data Visualization” at UCLA. Contributors include Kristina Liv Larsen at the David Rumsey Map Center at Stanford University. Materials are sourced from Stanford University Library, the Huntington Library, the Internet Archive and other digital repositories. Users of these resources are permitted and encouraged to distribute them in part or whole according to standards and practices of IIIF, the International Image Interopeability Framework. 
 featured:
-  - https://api.dc.library.northwestern.edu/api/v2/works/4bdb5a22-6c7f-498d-8e6e-e49ea9bc4778?as=iiif
-  - https://api.dc.library.northwestern.edu/api/v2/works/c26591b2-994b-4ba3-a87e-9124419fa91b?as=iiif
-  - https://api.dc.library.northwestern.edu/api/v2/works/d4c62d7f-f50d-4b29-85e0-5d380675bec7?as=iiif
-  - https://iiif.vam.ac.uk/collections/O74660/manifest.json
-  - https://api.dc.library.northwestern.edu/api/v2/works/e0d60273-e64c-49d8-99dc-d1af8f4c6266?as=iiif
+  - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
+  - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
+  - https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00013378/manifest
+  - https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~338039~90106023/manifest
+  - https://www.loc.gov/item/76697117/manifest.json
 search:
   page:
     title: Search
