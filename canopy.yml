@@ -2,21 +2,15 @@ title: Maps and the History of Medicine
 collection:
   - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
   - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
-  - https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00013378/manifest
-  - https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~338039~90106023/manifest
-  - https://www.loc.gov/item/76697117/manifest.json
 manifest:
-  - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
-  - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
   - https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00013378/manifest
   - https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~338039~90106023/manifest
   - https://www.loc.gov/item/76697117/manifest.json
 metadata:
-  - Subject: Maps and the History of Medicine
-  - Date: Spring 2026
+  - Subject
+  - Date
   - Language
-  - Genre: Materials for UCLA HIST 191I (Zeleny)
-  - Note: This Mixtape collection was curated by Dr. Chien-Ling Liu Zeleny for use in her course HIST 191I: "Plotting Death: Maps, Medicine & Data Visualization” at UCLA. Contributors include Kristina Liv Larsen at the David Rumsey Map Center at Stanford University. Materials are sourced from Stanford University Library, the Huntington Library, the Internet Archive and other digital repositories. Users of these resources are permitted and encouraged to distribute them in part or whole according to standards and practices of IIIF, the International Image Interopeability Framework. 
+  - Genre
 featured:
   - https://www.digitalcommonwealth.org/search/commonwealth:3f463966q/manifest
   - https://iiif.juncture-digital.org/wc:Map_of_the_Parish_of_Bethnal_Green%2C_Shewing_the_Cholera_Mist_Wellcome_L0071632.jpg/manifest.json
